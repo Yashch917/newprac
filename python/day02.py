@@ -22,9 +22,8 @@ elif marks>=40:
 
 print(f"Marks: {marks} \nGrade: {gr}\nResult: {res}")
 
-"""
 age = int(input("Enter Your Age:"))
-student=bool(input("Are You a Student? (True/False): "))
+student=bool(input("Are You a Student? (True/False): ").lower())
 
 if age >= 18 and student:
     print("Eligible")
@@ -34,7 +33,6 @@ if age < 18 or student:
 
 if not student:
     print("Condition is true")
-"""
 
 total=0
 for i in range(1,11):
